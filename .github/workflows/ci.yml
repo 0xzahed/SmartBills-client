@@ -15,17 +15,11 @@ jobs:
     env:
       # Placeholders, so the build and the page test need no real keys.
       VITE_apiKey: "test-value"
-      VITE_APIKEY: "test-value"
       VITE_appId: "1:123456789012:web:abcdef"
-      VITE_APPID: "test-value"
       VITE_authDomain: "test-value"
-      VITE_AUTHDOMAIN: "example.firebaseapp.com"
       VITE_messagingSenderId: "test-value"
-      VITE_MESSAGINGSENDERID: "test-value"
       VITE_projectId: "test-value"
-      VITE_PROJECTID: "test-value"
       VITE_storageBucket: "test-value"
-      VITE_STORAGEBUCKET: "test-value"
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
